@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Code-only release: raw generations, judge outputs and cleaned data
+# (paper tables and figures in Experiments/Results_Experiment/ stay tracked)
+Experiments/Baseline/**/*.jsonl
+Experiments/AraChild_Shield/**/*.jsonl
+Experiments/llm_judge/**/*.jsonl
+Experiments/llm_judge/**/*.csv
+Experiments/Cleaned_Data/*.csv
+
+# Uncomment to also leave out the input dataset and the embedding cache
+# AraChild_Database.csv
+# annotated_responses.csv
+# data/embeddings_cache.npz
