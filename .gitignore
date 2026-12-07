@@ -5,6 +5,9 @@
 __pycache__/
 .ipynb_checkpoints/
 
+# Resumable scoring checkpoints (00_calibrate_judge_weights.ipynb); final scores are in knn_optimization_results.csv
+*_checkpoint.json
+
 # Code-only release: raw generations, judge outputs and cleaned data
 # (paper tables and figures in Experiments/Results_Experiment/ stay tracked)
 Experiments/Baseline/**/*.jsonl
