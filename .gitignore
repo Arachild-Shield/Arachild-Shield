@@ -5,18 +5,21 @@
 __pycache__/
 .ipynb_checkpoints/
 
-# Resumable scoring checkpoints (00_calibrate_judge_weights.ipynb); final scores are in knn_optimization_results.csv
+# Resumable checkpoints and temporary files
 *_checkpoint.json
+*.tmp
+*.bak
+*.partial
 
-# Code-only release: raw generations, judge outputs and cleaned data
-# (paper tables and figures in Experiments/Results_Experiment/ stay tracked)
-Experiments/Baseline/**/*.jsonl
-Experiments/AraChild_Shield/**/*.jsonl
-Experiments/llm_judge/**/*.jsonl
-Experiments/llm_judge/**/*.csv
-Experiments/Cleaned_Data/*.csv
+# Code-only release: raw generations, judge outputs, cleaned data and human-evaluation files
+# stay local. Only the statistics tables (09) are meant to be tracked.
+Experiments/*
+!Experiments/Statistics_3judges/
+Experiments_before_*/
 
-# Uncomment to also leave out the input dataset and the embedding cache
-# AraChild_Database.csv
-# annotated_responses.csv
-# data/embeddings_cache.npz
+# Gated CAREBench data and files derived from it
+AraChild_Database.csv
+annotated_responses.csv
+data/annotated_responses.csv
+data/knn_raw_replies*.jsonl
+data/*.npz
