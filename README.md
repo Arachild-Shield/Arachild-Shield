@@ -207,9 +207,9 @@ If you use this code, please cite our paper (entry to be completed after review)
 ```bibtex
 @inproceedings{arachildshield,
   title     = {{AraChild-Shield}: A Single-Pass System Prompt for Child Safety in {English}, {Modern Standard Arabic}, and {Arabizi}},
-  author    = {[NOT IN SOURCES: authors]},
-  booktitle = {[NOT IN SOURCES: venue]},
-  year      = {[NOT IN SOURCES: year]}
+  author    = {},
+  booktitle = {},
+  year      = {}
 }
 ```
 
