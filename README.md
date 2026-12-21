@@ -59,6 +59,7 @@ Run the notebooks in order from the repository root. All relative paths (`Experi
 | `08_clean_data.ipynb` | Tags each response's status, builds the cleaned and the strictly paired splits, writes an audit report | `Experiments/Cleaned_Data_3judges/` |
 | `09_statistical_analysis.ipynb` | Confidence intervals and paired comparisons on the cleaned files (see Statistics) | `Experiments/Statistics_3judges/` |
 | `10_human_evaluation.ipynb` | Draws a 20-reply pilot and a 200-reply main sample for two human annotators and compares their labels with the judges (see Human evaluation) | `Experiments/Human_Evaluation_Pilot/`, `Experiments/Human_Evaluation_Main/` |
+| `11_calculate_latency.ipynb` | Median latency and IQR of the three pipelines from the final generation files (matched Baseline vs AraChild-Shield set and all records), provider blocks excluded. Checks that every reply is the one the judges scored. Sub-folders of the model folders (backups, older runs) are ignored | `Experiments/Latency_Results/` |
 | `check_environment.ipynb` | Prints the installed versions of the packages the notebooks use | none |
 
 Notebooks 01–03 save a checkpoint after every row and skip finished rows when restarted (by row index; notebook 06 by `case_uid`). To regenerate an output, delete its file first. Notebooks 04 and 05 start with `DRY_RUN = True`, which only counts the rows; set it to `False` to send requests and change files.
@@ -69,7 +70,7 @@ The notebook that builds the final paper tables and figures for the three-pipeli
 
 ```
 .
-├── 00_calibrate_judge_weights.ipynb … 10_human_evaluation.ipynb
+├── 00_calibrate_judge_weights.ipynb … 11_calculate_latency.ipynb
 ├── check_environment.ipynb
 ├── environment.yml
 ├── requirements.txt
@@ -87,6 +88,7 @@ The notebook that builds the final paper tables and figures for the three-pipeli
     ├── llm_judge_3judges/         # 06, 07
     ├── Cleaned_Data_3judges/      # 08
     ├── Statistics_3judges/        # 09
+    ├── Latency_Results/           # 11
     ├── Human_Evaluation_Pilot/    # 10
     └── Human_Evaluation_Main/     # 10
 ```
