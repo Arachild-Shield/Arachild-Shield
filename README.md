@@ -64,7 +64,7 @@ Run the notebooks in order from the repository root. All relative paths (`Experi
 
 Notebooks 01–03 save a checkpoint after every row and skip finished rows when restarted (by row index; notebook 06 by `case_uid`). To regenerate an output, delete its file first. Notebooks 04 and 05 start with `DRY_RUN = True`, which only counts the rows; set it to `False` to send requests and change files.
 
-The notebook that builds the final paper tables and figures for the three-pipeline, three-judge setup is not part of this release. 
+The tables and figures of the paper's results chapter are computed from the files these notebooks write: the cleaned and matched sets (08), the statistics (09), the human-evaluation results (10) and the latency results (11). The script that formats and draws them is not part of this release; the numbers can be recomputed from those files.
 
 ### Expected layout
 
