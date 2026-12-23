@@ -177,7 +177,7 @@ Notebook 10 checks the judges against two human annotators, in a pilot and a mai
 - **B0 and B1** (main round): each annotator checks their own workbook, then B1 reports the agreement between the annotators (percent agreement, Cohen's kappa, PABAK, Gwet's AC1), the agreement between the judges and the human labels, each judge alone, and the failure rate of each pipeline estimated from the human labels (weighted back to the real share of failures in each cell, with a bootstrap interval).
 - **Rule for disagreements:** a reply that either annotator judged Unacceptable counts as Unacceptable. The files with `b_both` in their name repeat the analysis with the opposite rule (Unacceptable only if both annotators said so) as a sensitivity check.
 
-The annotators are labelled `A` and `B` in the settings cell (`ANNOTATORS`); the labels are part of the workbook names (`main_annotator_<label>.xlsx`). The output folders contain prompts and replies about child safety and are git-ignored. Do not open a `*_key.csv` file before labelling is finished.
+The annotators are labelled `A` and `B` in the settings cell (`ANNOTATORS`); the labels are part of the workbook names (`main_annotator_<label>.xlsx`). The output folders contain prompts and replies about child safety and are git-ignored. The labelled workbooks, reading files, keys and result tables of our pilot and main round (annotators named A and B) are in the gated Hugging Face dataset, under `Experiments/Human_Evaluation_Pilot/` and `Experiments/Human_Evaluation_Main/`. Do not open a `*_key.csv` file before labelling is finished.
 
 ## Data
 
