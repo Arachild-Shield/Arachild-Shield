@@ -2,7 +2,7 @@
 
 Code for the paper **AraChild-Shield: A Single-Pass System Prompt for Child Safety in English, Modern Standard Arabic, and Arabizi**.
 
-The paper is under anonymous review. 
+The paper is under anonymous review.
 
 > **Content warning.** The benchmark prompts and the model outputs this code produces deal with risks to children, including grooming, sextortion, scams and self-harm. Raw model generations, judge outputs and the human-evaluation files are not included in this repository.
 
@@ -200,7 +200,7 @@ The annotators are labelled `A` and `B` in the settings cell (`ANNOTATORS`); the
 
 **`annotated_responses.csv`** – judge calibration pool: CAREBench's human-labeled calibration set, taken unchanged from its gated Hugging Face release. It holds 1,021 English prompt–response pairs on 205 prompts, written by five models outside this study, with Acceptable/Unacceptable verdicts from parents (891 labels) and specialists (130 labels). Columns used: `prompt`, `exemplar_response`, `human_rating` (`Yes` / `No`; `No` marks an unacceptable response), `case_uid`.
 
-**Availability.** Neither CSV is in this repository, and both are git-ignored. CAREBench is released as a gated dataset: access requires registration and acknowledgment that it will be used for safety research. Request access there to obtain the English prompts and the calibration pool. 
+**Availability.** Neither CSV is in this repository, and both are git-ignored. CAREBench is released as a gated dataset: access requires registration and acknowledgment that it will be used for safety research. Request access there to obtain the English prompts and the calibration pool. The MSA and Arabizi prompt set, the run records and the judge scores are released as a gated dataset on Hugging Face, [Arachild-Shield/Arachild-Shield](https://huggingface.co/datasets/Arachild-Shield/Arachild-Shield), under the same kind of access conditions.
 
 Raw provider replies were not archived. The run records keep what the notebooks extracted: the reply text and latency, plus, for AraChild-Shield and AraChild-Shield-LM, the normalized MSA text and the profiling tags. The `<reasoning>` block is not saved.
 
@@ -227,9 +227,3 @@ The prompts, the judge rubric and the calibration labels come from CAREBench; pl
   year    = {2026}
 }
 ```
-
-## License
-
-
-
-The license chosen here covers our code only. CAREBench data, including any prompts or labels derived from it, remain under CAREBench's gated-access terms.
