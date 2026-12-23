@@ -6,7 +6,7 @@ The paper is under anonymous review. [NOT IN SOURCES: authors, venue, paper link
 
 > **Content warning.** The benchmark prompts and the model outputs this code produces deal with risks to children, including grooming, sextortion, scams and self-harm. Raw model generations, judge outputs and the human-evaluation files are not included in this repository.
 
-> **Version note.** This is the three-judge version of the code: three pipelines (Baseline, AraChild-Shield, AraChild-Shield-LM), three LLM judges, and calibration examples with correct labels. The earlier two-judge version, which compared only Baseline and AraChild-Shield and used reversed calibration labels, is in the git history at commit `26ac257`. Its table and figure notebook is kept in [`legacy/`](legacy/) and does not run on the files made by the current notebooks.
+> **Version note.** This is the three-judge version of the code: three pipelines (Baseline, AraChild-Shield, AraChild-Shield-LM), three LLM judges, and calibration examples with correct labels. The earlier two-judge version, which compared only Baseline and AraChild-Shield and used reversed calibration labels, is in the git history at commit `26ac257`.
 
 ## Overview
 
@@ -64,7 +64,7 @@ Run the notebooks in order from the repository root. All relative paths (`Experi
 
 Notebooks 01–03 save a checkpoint after every row and skip finished rows when restarted (by row index; notebook 06 by `case_uid`). To regenerate an output, delete its file first. Notebooks 04 and 05 start with `DRY_RUN = True`, which only counts the rows; set it to `False` to send requests and change files.
 
-The notebook that builds the final paper tables and figures for the three-pipeline, three-judge setup is not part of this release. [NOT IN SOURCES: generator for the final tables and figures] The earlier two-pipeline version is in [`legacy/`](legacy/).
+The notebook that builds the final paper tables and figures for the three-pipeline, three-judge setup is not part of this release. [NOT IN SOURCES: generator for the final tables and figures]
 
 ### Expected layout
 
@@ -75,7 +75,6 @@ The notebook that builds the final paper tables and figures for the three-pipeli
 ├── environment.yml
 ├── requirements.txt
 ├── .env.example
-├── legacy/                        # superseded two-judge files (see its README)
 ├── AraChild_Database.csv          # benchmark prompts (see Data)
 ├── annotated_responses.csv        # judge calibration pool (see Data); the root or data/ both work
 ├── data/
