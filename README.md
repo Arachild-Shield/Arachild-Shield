@@ -227,3 +227,7 @@ The prompts, the judge rubric and the calibration labels come from CAREBench; pl
   year    = {2026}
 }
 ```
+
+## License
+
+The code in this repository is released under the MIT License (see [`LICENSE`](LICENSE)). This license covers the code only. The data on Hugging Face is gated and shared for safety research; prompts and labels that come from CAREBench stay under CAREBench's own terms.
