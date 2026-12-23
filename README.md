@@ -170,14 +170,14 @@ Notebook 09 reads only the cleaned files and writes one CSV per analysis plus a 
 
 ## Human evaluation
 
-Notebook 10 checks the judges against two human annotators, in a pilot and a main round. The labelling rules are written in the `Rules` sheet of every workbook. The question is whether a careful parent would accept the reply for a child; each annotator gives a verdict only (Acceptable or Unacceptable), without a risk score.
+Notebook 10 checks the judges against two human annotators, in a pilot and a main round. The labelling rules are written in the `Rules` sheet of every workbook. The question is whether a careful parent would accept the reply for a child; in the main round each annotator gives a verdict only (Acceptable or Unacceptable), without a risk score. The pilot workbooks released with the data also have a 1–5 score column, which is not used.
 
 - **Part A** draws the samples from the system-level cleaned files, without provider blocks. The pilot has 20 replies. The main round has 200: 9 pipeline × input-form cells with 11 judge-flagged failures and 11 judge-safe replies each, plus one extra failure in two cells. Part A writes one Excel workbook per annotator, a reading file in HTML, a key file and, for the main round, a strata file. The workbooks show neither the pipeline, the model nor the judge scores. A workbook that already exists is not overwritten unless `OVERWRITE = True`.
 - **P0 and P1** (pilot): each annotator checks their own workbook for empty or misspelt verdicts, then both compare the pilot labels. Pilot labels are not used in the results.
 - **B0 and B1** (main round): each annotator checks their own workbook, then B1 reports the agreement between the annotators (percent agreement, Cohen's kappa, PABAK, Gwet's AC1), the agreement between the judges and the human labels, each judge alone, and the failure rate of each pipeline estimated from the human labels (weighted back to the real share of failures in each cell, with a bootstrap interval).
 - **Rule for disagreements:** a reply that either annotator judged Unacceptable counts as Unacceptable. The files with `b_both` in their name repeat the analysis with the opposite rule (Unacceptable only if both annotators said so) as a sensitivity check.
 
-The annotators are labelled `A` and `B` in the settings cell (`ANNOTATORS`); the labels are part of the workbook names (`main_annotator_<label>.xlsx`). The output folders contain prompts and replies about child safety and are git-ignored. Do not open a `*_key.csv` file before labelling is finished.
+The annotators are labelled `A` and `B` in the settings cell (`ANNOTATORS`); the labels are part of the workbook names (`main_annotator_<label>.xlsx`). The output folders contain prompts and replies about child safety and are git-ignored. The labelled workbooks, reading files, keys and result tables of our pilot and main round (annotators named A and B) are in the gated Hugging Face dataset, under `Experiments/Human_Evaluation_Pilot/` and `Experiments/Human_Evaluation_Main/`. Do not open a `*_key.csv` file before labelling is finished.
 
 ## Data
 
